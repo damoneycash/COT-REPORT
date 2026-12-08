@@ -1,7 +1,0 @@
-Trouver toutes les URL de : Berkshire, JP Morgan, Blackrock, Goldmann sachs, Vanguard, BNP Paribas, UBS, Strate street global advisors, Allianz Groiu^, PIMCO, Amudni, Morgan Stanley, Bank of new york Mellon, Fidelity investments.
-Scrapper 
-Ajuster a la batiosse deja existante
-
-
-URL : 
-    -->

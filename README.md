@@ -1,8 +1,19 @@
-# License
+# 📊 COT Report Analyzer
 
-This project is licensed under the [MIT License](https://github.com/Sanji-moku/COT-analysis-app/blob/main/LICENSE).
+Streamlit dashboard that scrapes and analyses the CFTC **Commitments of Traders** reports to track how large speculators are positioned across FX, equity indices, metals, energy and crypto futures.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://commitments-of-traders.streamlitapp.com/)
+> **Credits:** co-developed with [Sanji-dev](https://github.com/Sanji-dev), based on the original [COT-analysis-app](https://github.com/Sanji-dev/COT-analysis-app) (MIT License). This repository is an English-language version.
+
+**Stack:** Python · pandas · BeautifulSoup · Streamlit · matplotlib / seaborn
+
+## Run it
+
+```bash
+pip install -r requirements.txt
+streamlit run Accueil_a.py
+```
+
+`main_scraper_a.py` refreshes the CSV files in `csv_folder/` from cftc.gov.
 
 The goal of this tool is to make it easier to analyze **Commitments of Traders** reports from [cftc.gov](https://www.cftc.gov/).
 
