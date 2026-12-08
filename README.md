@@ -95,3 +95,7 @@ This ranking is shown below as a metric.
 | Silver             | SILVER  | Metals          | [https://www.cftc.gov/dea/futures/deacmxsf.htm](https://www.cftc.gov/dea/futures/deacmxsf.htm)   |
 | Copper             | COPPER  | Metals          | [https://www.cftc.gov/dea/futures/deacmxsf.htm](https://www.cftc.gov/dea/futures/deacmxsf.htm)   |
 | Gold               | GOLD    | Metals          | [https://www.cftc.gov/dea/futures/deacmxsf.htm](https://www.cftc.gov/dea/futures/deacmxsf.htm)   |
+
+## License
+
+MIT License, see [LICENSE](LICENSE). Original copyright © 2022 Sanji-moku.
